@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <title>Error 404 | RealProType</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        body {
+            background-color: #0d1117;
+            color: #ffffff;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .codigo-error {
+            font-size: 6rem;
+            color: #ff7b72;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(255, 123, 114, 0.3);
+        }
+
+        h1 {
+            color: #00f2fe;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #8b949e;
+            font-size: 1.1rem;
+            max-width: 500px;
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+
+        .consola {
+            background: #161b22;
+            border: 1px solid #30363d;
+            padding: 15px 25px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            color: #58a6ff;
+            font-size: 0.9rem;
+            text-align: left;
+        }
+
+        .boton-volver {
+            display: inline-block;
+            background: transparent;
+            color: #00f2fe;
+            border: 2px solid #00f2fe;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .boton-volver:hover {
+            background: #00f2fe;
+            color: #000000;
+            box-shadow: 0 0 20px rgba(0, 242, 254, 0.4);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="codigo-error">> 404</div>
+    <h1>Error: Page_Not_Found</h1>
+    
+    <div class="consola">
+        <p style="color: #ff7b72; margin: 0;">$ run find-page</p>
+        <p style="color: #8b949e; margin: 0;">Error: La ruta especificada no existe en este servidor.</p>
+    </div>
+
+    <p>Parece que has intentado compilar una ruta que no existe o te has saltado un punto y coma en la URL.</p>
+    
+    <a href="/" class="boton-volver">Volver al inicio</a>
+
+</body>
+</html>
